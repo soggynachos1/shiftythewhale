@@ -13473,3 +13473,6 @@ position = Vector2(4302, 3897)
 
 [node name="coin100" parent="." unique_id=1988326860 instance=ExtResource("42_pr1ej")]
 position = Vector2(4230, 4120)
+
+[node name="coin101" parent="." unique_id=51814024 instance=ExtResource("42_pr1ej")]
+position = Vector2(4136, 4235)
