@@ -91,6 +91,8 @@ radius = 122.81155
 [sub_resource type="CircleShape2D" id="CircleShape2D_opjg5"]
 radius = 12.834723
 
+[sub_resource type="LabelSettings" id="LabelSettings_dqkch"]
+
 [node name="player" type="CharacterBody2D" unique_id=81432111]
 motion_mode = 1
 script = ExtResource("1_g2els")
@@ -142,7 +144,16 @@ shape = SubResource("CircleShape2D_opjg5")
 [node name="coin_count" type="CanvasLayer" parent="." unique_id=1793238589]
 
 [node name="HBoxContainer" type="HBoxContainer" parent="coin_count" unique_id=606353866]
-offset_right = 40.0
+offset_left = 163.00002
+offset_right = 264.0
 offset_bottom = 40.0
+scale = Vector2(1.4786978, 1.5526731)
+
+[node name="coin_label" type="Label" parent="coin_count/HBoxContainer" unique_id=694553238]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Coin Count: "
+label_settings = SubResource("LabelSettings_dqkch")
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

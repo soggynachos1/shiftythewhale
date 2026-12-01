@@ -5,6 +5,7 @@ signal phase_changed(is_dimension_a: bool)
 @onready var dimension_a: TileMapLayer = $sea_tilemap
 @onready var dimension_b: TileMapLayer = $dimension_changed
 
+
 var is_dimension_a_active: bool = true
 
 func _ready() -> void:

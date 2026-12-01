@@ -2,6 +2,7 @@ extends CharacterBody2D
 class_name Player
 
 @onready var anim_sprite: AnimatedSprite2D = $orca
+@onready var coins_label: Label = %coin_label
 
 var speed = 500.0
 var hearts_lists: Array[TextureRect]
@@ -30,12 +31,14 @@ func game_over():
 	var scene = load("res://scenes/game_over_ui.tscn") as PackedScene
 	get_tree().change_scene_to_packed.call_deferred(scene)
 	
-func set_coin(new_coin_count: int) -> void:
+func set_count(new_coin_count: int) -> void:
 	coin_counter = new_coin_count
+	coins_label.text = "Coin Count: " + str(coin_counter)
 	
 func _on_area_2d_area_entered(area: Area2D) -> void:
 	if area.is_in_group("coin"):
-		set_coin(coin_counter + 1)
+		set_count(coin_counter + 1)
+		print(coin_counter)
 	
 #physics this is where all movement goes
 func _physics_process(_delta: float):
