@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796098596|73918273';
+const CACHE_VERSION = '1796098788|265466307';
 /** @type {string} */
 const CACHE_PREFIX = 'Shiftythewhale-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
