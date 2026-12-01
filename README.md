@@ -1,4 +1,4 @@
-*******Shifty the Whale is a 2d platformer game made by the computing and technology club at NMSU-Alamogordo. We wanted to make a 'Shift" themed game for enhancing and classic style gameplay!
+Shifty the Whale is a 2d platformer game made by the computing and technology club at NMSU-Alamogordo. We wanted to make a 'Shift" themed game for enhancing and classic style gameplay!
 
 The controls are "WASD" or up/down + left/right arrow keys to move, and the shift key is for switching between dimensions.
 
