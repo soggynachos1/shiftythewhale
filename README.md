@@ -12,9 +12,9 @@ The controls are "WASD" or up/down + left/right arrow keys to move, and the shif
 Creator Credits:
 
 Angelique Carrillo: Scripting/Game Mechanics
-Kethy: UI/Graphic design 
-Diego: SFX, and Level design
+Kethy Young: UI/Graphic design 
+Diego Balderaz: SFX, and Level design
 
-made with GODOT 4.7.2
+-made with GODOT 4.7.2
 
 
